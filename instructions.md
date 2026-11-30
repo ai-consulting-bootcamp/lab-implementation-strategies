@@ -6,52 +6,88 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
-## Learning Goal
+**Scenario**  
+You've designed a great AI agent, but how do you actually get it adopted in a real organization? Implementation is more than just building, it's about change management, stakeholder buy-in, phased rollouts, and learning from others who've succeeded. This lab asks you to research real-world case studies and design implementation strategies based on proven patterns.
 
-You will build one Implementation Strategies workflow path and prove data moves from input to output correctly.
+**Learning Objectives**
+- [ ] Research documented case studies of successful AI agent implementations
+- [ ] Identify common patterns and best practices from real companies
+- [ ] Extract implementation strategies that led to success
+- [ ] Design an implementation strategy framework based on research findings
+- [ ] Recognize anti-patterns and common pitfalls from failed implementations
 
-## Working Context
+**Estimated Time:** 60-90 minutes (research and design)
 
-This lab turns a manual handoff into a small automated workflow.
-You define one input, one transformation, and one output a reviewer can inspect.
-Avoid broad automation. Prove the critical path first.
+**Prerequisites:**
+- [ ] Understanding of AI agents and their capabilities
+- [ ] Basic research skills
+- [ ] Familiarity with business implementation concepts
+- [ ] Access to internet for research
 
-## Proof of Learning
+---
 
-Submit one `lab_proof.md` with the workflow export or configuration, one execution trace, one input payload, and one output record.
+## Core path
 
-## Pseudocode
+1. Complete **Step 1: Research Case Studies**.
+2. Complete **Case Study 1: [Company Name]**.
+3. Complete **Step 2: Analyze Patterns**.
+4. Complete **Step 3: Extract Best Practices**.
+5. Complete **Step 4: Design Implementation Strategy Framework**.
+6. Complete **Step 5: Document Your Findings**.
+7. Complete **1. Case Studies Reviewed**.
 
-```text
-INPUT: source event, message, ticket, or payload
-DECIDE: required fields, routing rule, and destination
-BUILD: trigger -> transform -> action
-VERIFY: inspect one successful run and output artifact
-EXPLAIN: justify the mapping and operational risk
-```
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
 
-## Prompt Discipline
+## Introduction
 
-Use AI for review, debugging, or critique. Do not ask it to produce the final artifact or final answer.
+Building an AI agent is only half the battle. The other half is getting it adopted, trusted, and integrated into real workflows. Many technically excellent projects fail because of poor implementation strategies.
 
-```text
-Role: Workflow reviewer
-Task: Challenge my event-flow plan before I build or submit.
-Inputs: trigger, sample payload, destination schema, and proof plan.
-Constraints: Do not build the workflow for me. Find brittle mappings and missing checks.
-Output format: three workflow risks, two trace checks, and one simplification.
-Verification: Name the execution evidence that proves the workflow ran.
-```
+**This lab teaches you:**
+- How to learn from real-world success stories
+- How to identify patterns that lead to adoption
+- How to design implementation strategies based on evidence
+- How to avoid common pitfalls
 
-## Build
+**Why this matters:**
+- Real-world implementation is different from building prototypes
+- Learning from others' successes saves time and money
+- Understanding adoption patterns helps you design better solutions
+- Research skills are essential for staying current in fast-moving AI field
+
+**Success criteria:**
+- [ ] Researched 3-5 documented case studies
+- [ ] Identified common implementation patterns
+- [ ] Extracted best practices and strategies
+- [ ] Created implementation strategy framework
+- [ ] Documented key insights and recommendations
+
+---
+
+## Reference Materials
+
+**Research Sources:**
+- [OpenAI Customer Stories](https://openai.com/customer-stories)
+- [Anthropic Case Studies](https://www.anthropic.com/case-studies)
+- [LangChain Production Examples](https://docs.langchain.com/use_cases/)
+- [n8n Customer Stories](https://n8n.io/customers/)
+- Tech company blogs (Google, Microsoft, AWS AI case studies)
+- Industry publications (TechCrunch, VentureBeat AI sections)
+
+**Implementation Frameworks:**
+- Change management principles
+- Agile/iterative deployment
+- Phased rollout strategies
+- Stakeholder engagement
+
+---
 
 ## Step-by-Step Instructions
 
 ### Step 1: Research Case Studies
 
-Do: Find 3-5 documented case studies of successful AI agent implementations.
+**Objective:** Find 3-5 documented case studies of successful AI agent implementations.
 
-Do:
+**What to do:**
 1. **Search for case studies** in these areas:
    - Company blogs (OpenAI, Anthropic, LangChain, etc.)
    - Tech publications (articles about AI implementations)
@@ -77,6 +113,9 @@ Do:
    - **Key Learnings:** What can we learn from this?
 
 **Example case study template:**
+<details>
+<summary>Show code for this step (markdown)</summary>
+
 ```markdown
 ## Case Study 1: [Company Name]
 
@@ -100,13 +139,15 @@ Do:
 - [Insight 2]
 ```
 
+</details>
+
 ---
 
 ### Step 2: Analyze Patterns
 
-Do: Identify common patterns across the case studies.
+**Objective:** Identify common patterns across the case studies.
 
-Do:
+**What to do:**
 1. **Compare the case studies** and look for:
    - **Common implementation phases:** Did they all start with a pilot? Proof of concept?
    - **Similar challenges:** What problems appeared in multiple cases?
@@ -130,9 +171,9 @@ Do:
 
 ### Step 3: Extract Best Practices
 
-Do: Synthesize best practices from your research.
+**Objective:** Synthesize best practices from your research.
 
-Do:
+**What to do:**
 1. **Create a best practices list** organized by category:
 
 **Planning & Scoping:**
@@ -168,21 +209,21 @@ Do:
 
 ### Step 4: Design Implementation Strategy Framework
 
-Do: Create a reusable framework based on your research.
+**Objective:** Create a reusable framework based on your research.
 
-Do:
+**What to do:**
 1. **Design a framework** that others can use to plan implementations:
 
 **Framework Structure:**
-- **Phase 1: Proof of Concept** (Actions to take, why, how long)
-- **Phase 2: Pilot Program** (Actions to take, why, how long)
-- **Phase 3: Limited Rollout** (Actions to take, why, how long)
-- **Phase 4: Full Deployment** (Actions to take, why, how long)
+- **Phase 1: Proof of Concept** (What to do, why, how long)
+- **Phase 2: Pilot Program** (What to do, why, how long)
+- **Phase 3: Limited Rollout** (What to do, why, how long)
+- **Phase 4: Full Deployment** (What to do, why, how long)
 
 **For each phase, include:**
 - Objectives
 - Activities
-- Verification criteria
+- Success criteria
 - Risks and mitigation
 - Stakeholder engagement
 - Timeline estimates
@@ -200,9 +241,9 @@ Do:
 
 ### Step 5: Document Your Findings
 
-Do: Create a comprehensive document summarizing your research and framework.
+**Objective:** Create a comprehensive document summarizing your research and framework.
 
-Do:
+**What to do:**
 1. **Create a research summary document** with:
 
 **Section 1: Case Studies Summary**
@@ -223,7 +264,7 @@ Do:
 **Section 4: Implementation Framework**
 - Phased approach
 - Activities for each phase
-- Verification criteria
+- Success criteria
 - Timeline estimates
 
 **Section 5: Key Insights**
@@ -237,6 +278,9 @@ Do:
 - Red flags
 
 2. **Use this template:**
+
+<details>
+<summary>Show code for this step (markdown)</summary>
 
 ```markdown
 # AI Agent Implementation Strategies - Research Summary
@@ -260,10 +304,16 @@ Do:
 [What not to do]
 ```
 
+</details>
+
 ---
 
 ## Submission Guidelines
 
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
 
 ## Extension Activities (Optional)
 
@@ -334,23 +384,40 @@ Do:
 **Issue:** Hard to distinguish best practices from marketing
 - **Solution:** Look for measurable results, check for independent validation, compare multiple sources, focus on implementation details rather than outcomes claims
 
-## Verify
+## Progressive tips and templates
 
-The reviewer can inspect one run trace and see the observable output in the destination.
+Use this section after you try the core path.
 
-## Explain
+### Tip 1: Complete one checkpoint
 
-What is the first failure mode you would monitor if this workflow ran daily?
+Finish one task and record its evidence before you start the next task.
 
-## Submission Sanity Check
+### Tip 2: Open only the help for the current task
 
-Before you submit:
-- Keep only files for this lab.
-- Name files clearly.
-- Remove secrets, API keys, tokens, and unrelated data.
-- Make `lab_proof.md` the entry point for the reviewer.
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
 
-## Optional Stretch
+### Tip 3: Ask for one missing piece
 
-- Add one operational control: retry handling, error notification, duplicate detection, audit logging, or a second route.
-- Create a small UI with vibecoding only if it safely submits or previews the workflow input. Deploy only if no credentials are exposed.
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.

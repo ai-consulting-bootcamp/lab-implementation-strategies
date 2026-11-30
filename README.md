@@ -1,7 +1,5 @@
 # Brilliant model, blocked procurement
 
-**Track:** Module 3 — Advanced agents & n8n · **When:** Week 5, Day 4 · **Status:** Optional / Extra
-
 This repository contains everything you need for this lab.
 
 ## Files
